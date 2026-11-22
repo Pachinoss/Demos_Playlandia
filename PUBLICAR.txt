@@ -1,0 +1,47 @@
+PLAYLANDIA CAFE - PUBLICACION DE LAS DOS DEMOS
+
+Este paquete publica la portada index.html y las dos propuestas completas.
+Es una demostracion con datos ficticios. No es el sistema de produccion del
+local: el personal entra mediante un selector de rol, sin autenticacion privada.
+No introducir datos personales reales. Los cobros no ejecutan cargos bancarios.
+
+REQUISITOS
+- Apache 2.4, mod_rewrite y AllowOverride que permita las reglas .htaccess.
+- PHP 8.1 o posterior con mbstring, JSON y sesiones.
+- HTTPS para las cookies seguras y las funciones de camara/QR.
+- No requiere MySQL, Node, npm, compilacion ni servicios externos.
+
+INSTALACION
+1. Haz copia del sitio anterior si ya existe.
+2. Extrae el contenido del ZIP en la carpeta publica elegida, incluyendo los
+   tres .htaccess. Puede ser la raiz del dominio o una subcarpeta.
+3. Conserva exactamente los nombres PlaylandiaCafe y PlaylandiaCafe2,
+   incluidas las mayusculas, y la carpeta assets de la portada.
+4. Permite al usuario de PHP escribir en storage/data y storage/sessions
+   dentro de cada demo. No es necesario dar permisos 777.
+5. Abre la URL de la carpeta: se mostrara index.html. Entra en ambas tarjetas.
+   La primera visita a cada plan crea sus datos ficticios de forma automatica.
+6. Comprueba ambos planes, registro familiar, sesiones, pedidos y QR.
+   Configura la URL publica en Mesas antes de imprimir codigos QR.
+7. Elimina el ZIP del alojamiento una vez extraido.
+
+CONFIGURACION
+Cada propuesta usa JSON independiente; no se incluyen credenciales MySQL,
+datos locales, cuentas registradas en pruebas ni sesiones existentes.
+Se desactiva la seleccion automatica del almacenamiento por direccion local.
+El entorno demo se conserva deliberadamente para que los accesos funcionen.
+Las carpetas data contienen las plantillas ficticias necesarias para arrancar;
+no deben borrarse. Los registros de uso se guardan en storage/data.
+
+COMPROBACION DEL HOSTING
+Una portada que abre pero rutas internas que dan 404 suele indicar que no se
+aplican las reglas .htaccess. Un error 500 requiere consultar el registro PHP
+del hosting y revisar version, extensiones y permisos de escritura.
+La configuracion y el almacenamiento deben devolver 403 al abrirlos por URL.
+No se ha realizado un despliegue ni una prueba en el hosting de destino.
+
+MANTENIMIENTO
+Las modificaciones hechas en las demos son persistentes y compartidas entre
+visitantes. Para reiniciar una demo, haz primero una copia y elimina solamente
+sus archivos storage/data/basico.json y storage/data/profesional.json. No hagas
+esto durante sesiones activas. Los datos nuevos se recrearan en la siguiente visita.

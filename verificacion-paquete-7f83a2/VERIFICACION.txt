@@ -1,0 +1,16 @@
+VERIFICACION LOCAL - 16/11/2026
+
+PHP 8.2.12, Apache XAMPP, Chrome instalado.
+PlaylandiaCafe: sintaxis correcta en 83 archivos PHP; 52 pruebas de reglas;
+127 rutas y comprobaciones de navegador correctas.
+PlaylandiaCafe2: sintaxis correcta en 83 archivos PHP; 54 pruebas de reglas;
+127 rutas y comprobaciones de navegador correctas.
+
+Las pruebas cubren ambos planes, familias, sesiones, ampliaciones, pedidos,
+cobros internos, permisos, QR, movil y formularios sin JavaScript.
+Portada comprobada a 1440 y 390 px: enlaces y recursos correctos, sin
+desbordamiento horizontal ni errores JavaScript.
+
+El paquete usa JSON y entorno demo, sin credenciales de conexion, datos
+locales, sesiones, dependencias Node ni resultados de pruebas.
+La verificacion local no garantiza la configuracion del hosting de destino.

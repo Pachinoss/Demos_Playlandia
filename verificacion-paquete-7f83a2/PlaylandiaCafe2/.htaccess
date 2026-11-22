@@ -1,0 +1,8 @@
+DirectoryIndex index.php
+RewriteEngine On
+RewriteRule ^(?:controllers|models|views|core|services|repositories|config|data|storage|node_modules|tests|docs|tools|resources)(?:/|$) - [F,END,NC]
+RewriteRule ^(?:iniciar|enrutador)\.php$ - [F,END,NC]
+RewriteRule (^|/)\. - [F,END]
+RewriteRule \.(?:json|sql|md|mjs|zip)$ - [F,END,NC]
+RewriteRule ^index\.php$ - [END]
+RewriteRule ^ index.php [END]

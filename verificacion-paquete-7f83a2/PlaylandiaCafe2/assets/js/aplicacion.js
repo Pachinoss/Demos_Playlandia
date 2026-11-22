@@ -1,0 +1,20 @@
+import { prepararFormularios } from './formularios.js';
+import { prepararInterfaz } from './interfaz.js';
+import { prepararNinos } from './ninos.js';
+import { prepararPedidos } from './pedidos.js';
+import { prepararCobros } from './cobros.js';
+import { iniciarCronometros } from './cronometros.js';
+import { iniciarActualizaciones } from './actualizaciones.js';
+import { prepararMejoras } from './mejoras.js';
+import { iniciarNotificaciones } from './notificaciones.js';
+import '../../public/vendor/qr.js';
+
+prepararInterfaz();
+prepararFormularios();
+prepararNinos();
+prepararPedidos();
+prepararCobros();
+iniciarCronometros();
+iniciarActualizaciones();
+prepararMejoras();
+iniciarNotificaciones();

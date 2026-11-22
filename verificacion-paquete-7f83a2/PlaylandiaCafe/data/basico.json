@@ -1,0 +1,365 @@
+{
+    "referencia": "2026-11-15T19:55:22Z",
+    "estado": {
+        "families": [
+            {
+                "id": "f0",
+                "name": "Familia Martínez",
+                "guardian": "Laura Martínez",
+                "phone": "612345001",
+                "children": [
+                    {
+                        "id": "c00",
+                        "name": "Lucas",
+                        "birthDate": "2020-05-12",
+                        "notes": ""
+                    },
+                    {
+                        "id": "c01",
+                        "name": "Sofía",
+                        "birthDate": "2022-05-12",
+                        "notes": ""
+                    }
+                ],
+                "createdAt": "2026-11-15T19:55:22Z"
+            },
+            {
+                "id": "f1",
+                "name": "Familia García",
+                "guardian": "Pablo García",
+                "phone": "622345002",
+                "children": [
+                    {
+                        "id": "c10",
+                        "name": "Mateo",
+                        "birthDate": "2020-05-12",
+                        "notes": ""
+                    }
+                ],
+                "createdAt": "2026-11-15T19:55:22Z"
+            },
+            {
+                "id": "f2",
+                "name": "Familia López",
+                "guardian": "Marta López",
+                "phone": "632345003",
+                "children": [
+                    {
+                        "id": "c20",
+                        "name": "Valentina",
+                        "birthDate": "2020-05-12",
+                        "notes": ""
+                    },
+                    {
+                        "id": "c21",
+                        "name": "Leo",
+                        "birthDate": "2022-05-12",
+                        "notes": ""
+                    }
+                ],
+                "createdAt": "2026-11-15T19:55:22Z"
+            },
+            {
+                "id": "f3",
+                "name": "Familia Fernández",
+                "guardian": "Ana Fernández",
+                "phone": "642345004",
+                "children": [
+                    {
+                        "id": "c30",
+                        "name": "Martín",
+                        "birthDate": "2020-05-12",
+                        "notes": ""
+                    }
+                ],
+                "createdAt": "2026-11-15T19:55:22Z"
+            },
+            {
+                "id": "f4",
+                "name": "Familia Ruiz",
+                "guardian": "Carlos Ruiz",
+                "phone": "652345005",
+                "children": [
+                    {
+                        "id": "c40",
+                        "name": "Emma",
+                        "birthDate": "2020-05-12",
+                        "notes": ""
+                    }
+                ],
+                "createdAt": "2026-11-15T19:55:22Z"
+            },
+            {
+                "id": "f5",
+                "name": "Familia Sánchez",
+                "guardian": "Elena Sánchez",
+                "phone": "662345006",
+                "children": [
+                    {
+                        "id": "c50",
+                        "name": "Daniel",
+                        "birthDate": "2020-05-12",
+                        "notes": ""
+                    },
+                    {
+                        "id": "c51",
+                        "name": "Alba",
+                        "birthDate": "2022-05-12",
+                        "notes": ""
+                    }
+                ],
+                "createdAt": "2026-11-15T19:55:22Z"
+            },
+            {
+                "id": "f6",
+                "name": "Familia Romero",
+                "guardian": "Lucía Romero",
+                "phone": "672345007",
+                "children": [
+                    {
+                        "id": "c60",
+                        "name": "Olivia",
+                        "birthDate": "2020-05-12",
+                        "notes": ""
+                    }
+                ],
+                "createdAt": "2026-11-15T19:55:22Z"
+            },
+            {
+                "id": "f7",
+                "name": "Familia Torres",
+                "guardian": "David Torres",
+                "phone": "682345008",
+                "children": [
+                    {
+                        "id": "c70",
+                        "name": "Hugo",
+                        "birthDate": "2020-05-12",
+                        "notes": ""
+                    }
+                ],
+                "createdAt": "2026-11-15T19:55:22Z"
+            }
+        ],
+        "sessions": [
+            {
+                "id": "s00",
+                "familyId": "f0",
+                "childId": "c00",
+                "childName": "Lucas",
+                "startedAt": "2026-11-15T19:18:22Z",
+                "minutes": 60,
+                "endedAt": null,
+                "amount": 0
+            },
+            {
+                "id": "s01",
+                "familyId": "f0",
+                "childId": "c01",
+                "childName": "Sofía",
+                "startedAt": "2026-11-15T19:14:22Z",
+                "minutes": 60,
+                "endedAt": null,
+                "amount": 0
+            },
+            {
+                "id": "s10",
+                "familyId": "f1",
+                "childId": "c10",
+                "childName": "Mateo",
+                "startedAt": "2026-11-15T19:37:22Z",
+                "minutes": 60,
+                "endedAt": null,
+                "amount": 0
+            },
+            {
+                "id": "s20",
+                "familyId": "f2",
+                "childId": "c20",
+                "childName": "Valentina",
+                "startedAt": "2026-11-15T18:59:22Z",
+                "minutes": 60,
+                "endedAt": null,
+                "amount": 0
+            },
+            {
+                "id": "s21",
+                "familyId": "f2",
+                "childId": "c21",
+                "childName": "Leo",
+                "startedAt": "2026-11-15T18:55:22Z",
+                "minutes": 60,
+                "endedAt": null,
+                "amount": 0
+            },
+            {
+                "id": "s30",
+                "familyId": "f3",
+                "childId": "c30",
+                "childName": "Martín",
+                "startedAt": "2026-11-15T19:30:22Z",
+                "minutes": 60,
+                "endedAt": null,
+                "amount": 0
+            },
+            {
+                "id": "s40",
+                "familyId": "f4",
+                "childId": "c40",
+                "childName": "Emma",
+                "startedAt": "2026-11-15T19:12:22Z",
+                "minutes": 60,
+                "endedAt": null,
+                "amount": 0
+            },
+            {
+                "id": "s50",
+                "familyId": "f5",
+                "childId": "c50",
+                "childName": "Daniel",
+                "startedAt": "2026-11-15T19:43:22Z",
+                "minutes": 60,
+                "endedAt": null,
+                "amount": 0
+            },
+            {
+                "id": "s51",
+                "familyId": "f5",
+                "childId": "c51",
+                "childName": "Alba",
+                "startedAt": "2026-11-15T19:39:22Z",
+                "minutes": 60,
+                "endedAt": null,
+                "amount": 0
+            },
+            {
+                "id": "s60",
+                "familyId": "f6",
+                "childId": "c60",
+                "childName": "Olivia",
+                "startedAt": "2026-11-15T19:07:22Z",
+                "minutes": 60,
+                "endedAt": null,
+                "amount": 0
+            },
+            {
+                "id": "s70",
+                "familyId": "f7",
+                "childId": "c70",
+                "childName": "Hugo",
+                "startedAt": "2026-11-15T19:48:22Z",
+                "minutes": 60,
+                "endedAt": null,
+                "amount": 0
+            },
+            {
+                "id": "old1",
+                "familyId": "f1",
+                "childId": "c10",
+                "childName": "Mateo",
+                "startedAt": "2026-11-14T18:55:22Z",
+                "minutes": 60,
+                "endedAt": "2026-11-14T19:55:22Z",
+                "amount": 1200
+            },
+            {
+                "id": "old2",
+                "familyId": "f2",
+                "childId": "c20",
+                "childName": "Valentina",
+                "startedAt": "2026-11-13T18:55:22Z",
+                "minutes": 60,
+                "endedAt": "2026-11-13T19:55:22Z",
+                "amount": 1200
+            },
+            {
+                "id": "old3",
+                "familyId": "f3",
+                "childId": "c30",
+                "childName": "Martín",
+                "startedAt": "2026-11-12T18:55:22Z",
+                "minutes": 60,
+                "endedAt": "2026-11-12T19:55:22Z",
+                "amount": 1200
+            },
+            {
+                "id": "old4",
+                "familyId": "f4",
+                "childId": "c40",
+                "childName": "Emma",
+                "startedAt": "2026-11-11T18:55:22Z",
+                "minutes": 60,
+                "endedAt": "2026-11-11T19:55:22Z",
+                "amount": 1200
+            },
+            {
+                "id": "old5",
+                "familyId": "f5",
+                "childId": "c50",
+                "childName": "Daniel",
+                "startedAt": "2026-11-10T18:55:22Z",
+                "minutes": 60,
+                "endedAt": "2026-11-10T19:55:22Z",
+                "amount": 1200
+            },
+            {
+                "id": "old6",
+                "familyId": "f6",
+                "childId": "c60",
+                "childName": "Olivia",
+                "startedAt": "2026-11-09T18:55:22Z",
+                "minutes": 60,
+                "endedAt": "2026-11-09T19:55:22Z",
+                "amount": 1200
+            }
+        ],
+        "staff": [
+            {
+                "id": "u1",
+                "name": "Andrea",
+                "email": "andrea@playlandia.demo",
+                "role": "admin",
+                "active": true
+            },
+            {
+                "id": "u2",
+                "name": "Marcos",
+                "email": "marcos@playlandia.demo",
+                "role": "employee",
+                "active": true
+            }
+        ],
+        "activity": [
+            {
+                "id": "979994a955dd3aee",
+                "text": "¡Todo listo para un nuevo día de juegos!",
+                "at": "2026-11-15T19:55:22Z"
+            },
+            {
+                "id": "1d80fa0e925c00d5",
+                "text": "Hugo ha entrado a jugar",
+                "at": "2026-11-15T19:48:22Z"
+            },
+            {
+                "id": "d382c82781a8fa52",
+                "text": "Daniel ha entrado a jugar",
+                "at": "2026-11-15T19:43:22Z"
+            },
+            {
+                "id": "80d1ddd4403cef8b",
+                "text": "Alba ha entrado a jugar",
+                "at": "2026-11-15T19:39:22Z"
+            },
+            {
+                "id": "9b8d0bd6226c01fa",
+                "text": "Mateo ha entrado a jugar",
+                "at": "2026-11-15T19:37:22Z"
+            }
+        ],
+        "tables": [],
+        "products": [],
+        "orders": [],
+        "items": [],
+        "payments": []
+    }
+}

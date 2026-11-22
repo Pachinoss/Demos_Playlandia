@@ -1,0 +1,25 @@
+{
+  "name": "playlandia-cafe-mvc",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node tests/ejecutar.mjs",
+    "test:navegador": "node tests/navegador.mjs",
+    "qr": "esbuild resources/qr.js --bundle --minify --platform=browser --format=esm --outfile=public/vendor/qr.js",
+    "estilos": "tailwindcss -i resources/css/aplicacion.css -o assets/css/aplicacion.css --minify",
+    "estilos:vigilar": "tailwindcss -i resources/css/aplicacion.css -o assets/css/aplicacion.css --watch"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@prettier/plugin-php": "^0.26.0",
+    "@tailwindcss/cli": "^4.1.0",
+    "esbuild": "^0.28.2",
+    "prettier": "^3.10.1",
+    "tailwindcss": "^4.1.0"
+  },
+  "dependencies": {
+    "flatpickr": "^4.6.13",
+    "html5-qrcode": "^2.3.8",
+    "qrcode": "^1.5.4"
+  }
+}

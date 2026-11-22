@@ -1,0 +1,5 @@
+DirectoryIndex index.html
+Require all denied
+RewriteEngine On
+RewriteRule (^|/)\. - [F,END]
+RewriteRule \.(?:zip|ps1|cjs|mjs|md|txt|log|bak)$ - [F,END,NC]

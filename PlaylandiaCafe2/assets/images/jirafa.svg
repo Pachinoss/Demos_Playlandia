@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 440" fill="none">
+<title>La jirafa de Playlandia</title>
+<ellipse cx="119" cy="421" rx="83" ry="10" fill="#294D40" opacity=".1"/>
+<path d="M48 276c-22 11-29 35-25 62" stroke="#294D40" stroke-width="6" stroke-linecap="round"/><path d="m23 330-4 19 10-8" fill="#294D40"/>
+<path d="m70 304-9 104c0 12 18 12 19 0l13-97m40-5 1 101c0 12 18 12 19 0l8-106" fill="#E9E7DA" stroke="#294D40" stroke-width="3" stroke-linejoin="round"/>
+<path d="M157 100c-6 44-4 94-1 132 33 8 39 28 36 53-2 18-15 27-30 29l12 94c2 13-17 15-19 2l-19-96H99l-6 96c-1 13-20 12-20-1l-2-96c-23-3-34-16-34-34 0-24 23-37 61-36l23-148" fill="#FBF9F1" stroke="#294D40" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="m122 103 1 141" stroke="#294D40" stroke-width="6"/>
+<path d="M124 43c-14-20-32-17-29-7 2 11 13 19 25 19m50-14c10-22 28-23 29-11 1 11-12 22-25 23" fill="#E8E8DA" stroke="#294D40" stroke-width="3"/>
+<path d="m133 31-5-17m32 17 5-17" stroke="#294D40" stroke-width="5" stroke-linecap="round"/><circle cx="127" cy="11" r="6" fill="#7F9D87"/><circle cx="166" cy="11" r="6" fill="#7F9D87"/>
+<path d="M118 52c-1-25 44-31 58-8l10 17c18 0 32 8 31 21-1 14-16 20-33 16l-26-4-4 16-33-7Z" fill="#FBF9F1" stroke="#294D40" stroke-width="3" stroke-linejoin="round"/>
+<path d="M190 65c16-1 27 5 27 16s-11 17-25 16c-8-12-8-21-2-32" fill="#7F9D87"/><ellipse cx="161" cy="58" rx="5" ry="6" fill="#294D40"/><circle cx="162" cy="56" r="1.5" fill="white"/><path d="M176 88c6 4 13 5 19 1" stroke="#294D40" stroke-width="2" stroke-linecap="round"/>
+<g fill="#7F9D87"><path d="m130 115 15-2 6 16-7 13-16-7Zm-4 35 18-3 7 15-6 15-21-4Zm-4 37 20-4 9 17-6 15-26-2Zm-6 41 25-4 10 17-16 14-21-8Z"/><path d="m77 252 20 3 8 16-14 14-23-7Zm-29 25 13-8 7 17-5 14-13-7Zm57 2 17-15 23 6 4 22-22 12-17-8Zm49-27 20 3 12 17-7 13-23-1Z"/><path d="m79 319 10 1-3 24-11-2Zm-4 42 10 2-2 22-9-2Zm70-45 13-1 3 20-12 3Zm7 39 12-2 3 21-11 2ZM126 76l8-3 6 8-6 8-9-4Zm15 13 8-1 3 6-7 4-5-4Z"/></g>
+<path d="m73 409 18 1m64 1 18-2m-111 0 17 1m56-1 17 1" stroke="#294D40" stroke-width="6" stroke-linecap="round"/>
+</svg>

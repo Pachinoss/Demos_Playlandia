@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#304c40">
+  <meta name="description" content="Descubre las dos demos de Playlandia Café. Elige una versión y explora una experiencia pensada para el juego, el café y las familias.">
+  <title>Playlandia Café · Explora las demos</title>
+  <link rel="icon" type="image/svg+xml" href="PlaylandiaCafe/assets/images/jirafa.svg">
+  <style>
+    :root{color-scheme:light;--paper:#f8f6ef;--ink:#304c40;--muted:#687167;--line:#dddfd3;--clay:#ad573c}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--paper);color:var(--ink);font-family:'Segoe UI',Arial,sans-serif;-webkit-font-smoothing:antialiased}
+    a{color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent}
+    a:focus-visible{outline:3px solid var(--clay);outline-offset:7px}
+    .wrap{width:min(1120px,calc(100% - 64px));margin-inline:auto}
+    .header{display:flex;align-items:center;justify-content:space-between;padding-block:25px;border-bottom:1px solid var(--line);gap:20px}
+    .brand{display:flex;align-items:center;gap:11px}
+    .brand img{width:34px;height:57px;object-fit:contain}
+    .brand-name{font-family:'Trebuchet MS','Segoe UI',sans-serif;font-size:29px;font-weight:700;letter-spacing:-1.5px;line-height:1}
+    .brand-sub{display:block;margin-top:8px;font-size:8px;letter-spacing:2px;font-weight:600}
+    .header-note{display:flex;align-items:center;gap:9px;font-size:12px;color:var(--muted)}
+    .dot{width:7px;height:7px;border-radius:50%;background:#7c9877;flex:none}
+    .intro{position:relative;padding:52px 0 37px;text-align:center}
+    .eyebrow{margin:0 0 16px;font-size:10px;font-weight:700;letter-spacing:2.3px;text-transform:uppercase;color:var(--clay)}
+    h1{margin:0;font-family:'Trebuchet MS','Segoe UI',sans-serif;font-size:clamp(36px,4.4vw,58px);font-weight:700;line-height:1.08;letter-spacing:-2.4px}
+    h1 span{color:var(--clay)}
+    .intro-copy{max-width:540px;margin:20px auto 0;font-size:15px;line-height:1.7;color:var(--muted);text-wrap:pretty}
+    .spark{position:absolute;right:12%;top:66px;width:38px;height:38px;color:#bd9650;transform:rotate(12deg)}
+    .section-label{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 15px;font-size:10px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase}
+    .section-label span:last-child{color:var(--muted);font-size:11px;font-weight:400;letter-spacing:0;text-transform:none}
+    .demos{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+    .card{display:block;overflow:hidden;border:1px solid var(--line);border-radius:18px;background:#fffefa;transition:transform .25s,box-shadow .25s,border-color .25s}
+    .card:hover{transform:translateY(-5px);box-shadow:0 18px 38px #304c4010;border-color:#a7b6a2}
+    .preview{position:relative;height:245px;padding:24px 25px 0;overflow:hidden;background:#e9eddf;border-bottom:1px solid var(--line)}
+    .card.second .preview{background:#e2ecec}
+    .browser{overflow:hidden;border-radius:8px 8px 0 0;background:#fff;box-shadow:0 8px 25px #243a3320;transform:rotate(-1.5deg);transform-origin:bottom;transition:transform .3s}
+    .second .browser{transform:rotate(1.5deg)}
+    .card:hover .browser{transform:rotate(0) translateY(-3px)}
+    .browser-bar{height:21px;display:flex;align-items:center;gap:4px;padding-inline:10px;background:#fffdf8;border-bottom:1px solid #e8e8df}
+    .browser-bar i{width:4px;height:4px;background:#c3cabc;border-radius:50%}
+    .browser-bar span{margin-left:10px;font-size:7px;color:#7c8579;letter-spacing:.2px}
+    .browser img{display:block;width:100%;height:auto}
+    .version{position:absolute;right:16px;bottom:14px;display:flex;align-items:center;gap:7px;padding:8px 12px;border:1px solid #ffffff9c;border-radius:30px;background:#fffef5;font-size:10px;font-weight:600;box-shadow:0 3px 10px #304c400c}
+    .version b{color:var(--clay)}
+    .second .version b{color:#006c67}
+    .card-body{padding:24px 27px 26px}
+    .card-top{display:flex;justify-content:space-between;align-items:center;gap:12px}
+    .card-kicker{margin:0;font-size:10px;font-weight:700;letter-spacing:1.5px;color:var(--clay);text-transform:uppercase}
+    .second .card-kicker{color:#006c67}
+    .swatches{display:flex;gap:5px}
+    .swatches i{height:10px;width:10px;border-radius:50%;background:var(--swatch)}
+    h2{font-family:'Trebuchet MS','Segoe UI',sans-serif;font-size:27px;letter-spacing:-1px;margin:10px 0}
+    .description{margin:0;color:var(--muted);font-size:13px;line-height:1.75;min-height:46px;text-wrap:pretty}
+    .tags{display:flex;flex-wrap:wrap;gap:7px;margin:18px 0 23px;padding:0;list-style:none}
+    .tags li{border:1px solid #e4e6db;border-radius:5px;padding:5px 8px;font-size:10px;color:#64705e;background:#fafbf7}
+    .enter{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px 17px;border-radius:8px;background:var(--ink);color:#fff;font-size:13px;font-weight:600;transition:background .2s}
+    .second .enter{background:#006c67}
+    .card:hover .enter{background:#223c2f}
+    .second:hover .enter{background:#00534f}
+    .enter svg{width:18px;height:18px;transition:transform .2s}
+    .card:hover .enter svg{transform:translate(2px,-2px)}
+    .helper{display:flex;align-items:center;justify-content:center;gap:9px;margin:24px 0 30px;font-size:11px;color:var(--muted);text-align:center;line-height:1.6}
+    .helper svg{flex:none;width:16px;height:16px}
+    .footer{border-top:1px solid var(--line);padding-block:19px 24px;display:flex;justify-content:space-between;gap:12px;font-size:10px;color:var(--muted)}
+    .footer strong{font-weight:600;color:var(--ink)}
+    @media(min-width:1500px){.intro{padding-top:65px;padding-bottom:45px}.preview{height:275px}}
+    @media(max-width:760px){.wrap{width:calc(100% - 36px)}.header{padding-block:18px}.brand-name{font-size:25px}.brand-sub{font-size:7px;letter-spacing:1.6px}.header-note{font-size:10px}.intro{padding:38px 0 30px}h1{letter-spacing:-1.5px}.intro-copy{font-size:14px;max-width:390px}.spark{display:none}.demos{grid-template-columns:1fr;gap:20px}.preview{height:auto;aspect-ratio:2.08}.card-body{padding:23px}.description{min-height:0}.footer{flex-direction:column;align-items:center;text-align:center}.section-label{font-size:9px;letter-spacing:1px}.section-label span:last-child{font-size:10px}.helper{font-size:10px;margin-block:22px}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important}}
+  </style>
+</head>
+<body>
+  <header class="header wrap">
+    <div class="brand" aria-label="Playlandia Café">
+      <img src="PlaylandiaCafe/assets/images/jirafa.svg" alt="" width="34" height="57">
+      <div class="brand-name">playlandia<span class="brand-sub">CAFÉ &amp; PEQUEÑOS MOMENTOS</span></div>
+    </div>
+    <span class="header-note"><span class="dot" aria-hidden="true"></span>Un espacio, dos propuestas</span>
+  </header>
+  <main class="wrap">
+    <section class="intro" aria-labelledby="titulo">
+      <p class="eyebrow">Jugar. Compartir. Disfrutar.</p>
+      <h1 id="titulo">Dos propuestas.<br><span>Un mismo lugar para disfrutar.</span></h1>
+      <p class="intro-copy">La calidez del café, la magia del juego y los momentos en familia. Elige una demo y descubre cómo se siente vuestro local en digital.</p>
+      <svg class="spark" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M20 3v12m0 10v12M3 20h12m10 0h12M8 8l8 8m8 8 8 8M8 32l8-8m8-8 8-8"/></svg>
+    </section>
+    <section aria-label="Elige una de las dos demos">
+      <div class="section-label"><span>Dos formas de daros la bienvenida</span><span>Haz clic y empieza a explorar ↙</span></div>
+      <div class="demos">
+        <a class="card" href="PlaylandiaCafe/" aria-labelledby="demo1 entrar1">
+          <div class="preview">
+            <div class="browser"><div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i><span>playlandia · café &amp; pequeños momentos</span></div><img src="assets/demos/demo-1.jpg" alt="Vista previa de la primera demo: tonos cálidos, verdes y terracota" width="1440" height="1000"></div>
+            <span class="version"><b>01</b> · Natural y acogedora</span>
+          </div>
+          <div class="card-body">
+            <div class="card-top"><p class="card-kicker">Demo 01</p><span class="swatches" aria-hidden="true"><i style="--swatch:#365545"></i><i style="--swatch:#bd6749"></i><i style="--swatch:#e7ddc8"></i></span></div>
+            <h2 id="demo1">Playlandia Café</h2>
+            <p class="description">Una bienvenida cálida y cercana. Verdes naturales, tonos tierra y una experiencia que invita a quedarse un ratito más.</p>
+            <ul class="tags" aria-label="Qué puedes explorar"><li>El espacio</li><li>Gestión del parque</li><li>Área familiar</li></ul>
+            <span class="enter"><span id="entrar1">Entrar a la demo 01</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></span>
+          </div>
+        </a>
+        <a class="card second" href="PlaylandiaCafe2/" aria-labelledby="demo2 entrar2">
+          <div class="preview">
+            <div class="browser"><div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i><span>playlandia · jugar es crecer</span></div><img src="assets/demos/demo-2.jpg" alt="Vista previa de la segunda demo: la jirafa del local y una composición de colores suaves" width="1440" height="1000"></div>
+            <span class="version"><b>02</b> · Creativa y familiar</span>
+          </div>
+          <div class="card-body">
+            <div class="card-top"><p class="card-kicker">Demo 02</p><span class="swatches" aria-hidden="true"><i style="--swatch:#006c67"></i><i style="--swatch:#bcd8ed"></i><i style="--swatch:#f5c75e"></i></span></div>
+            <h2 id="demo2">Playlandia Café 2</h2>
+            <p class="description">La personalidad del local, con un aire fresco. Nuestra jirafa, colores suaves y pequeños detalles que celebran el juego en familia.</p>
+            <ul class="tags" aria-label="Qué puedes explorar"><li>El espacio</li><li>Gestión del parque</li><li>Área familiar</li></ul>
+            <span class="enter"><span id="entrar2">Entrar a la demo 02</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></span>
+          </div>
+        </a>
+      </div>
+    </section>
+    <p class="helper"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6m0-10v2"/></svg>Abre una demo, explora a tu ritmo y vuelve aquí para probar la otra.</p>
+  </main>
+  <footer class="footer wrap"><strong>Pequeñas aventuras. Grandes momentos en familia.</strong><span>Playlandia Café · Selección de demos</span></footer>
+</body>
+</html>

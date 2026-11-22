@@ -1,0 +1,9 @@
+<?php
+// Copiar como local.php. Ese archivo es privado y no debe compartirse.
+return [
+    'almacen' => 'mysql',
+    'conexion_mysql' => 'mysql:host=SERVIDOR;dbname=BASE_ACTUAL;charset=utf8mb4',
+    'usuario_mysql' => 'USUARIO',
+    'contrasena_mysql' => 'CONTRASENA',
+    'entorno' => 'demo',
+];
